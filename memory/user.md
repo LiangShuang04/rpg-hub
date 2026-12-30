@@ -22,3 +22,4 @@
 - Every agent created must appear in cmux (its own pane) and be removed (pane closed) when it is done.
 - Always run graphify (`graphify update .`) on every new worktree as it is created (soclaas_spawn.sh does it).
 - GOAL (2026-12-31 night): make the game production ready, push toward AAA graphics, make it stand out, and surprise the user with a FUN game when they wake up.
+- THEME (2026-12-31): post-apocalyptic + SCI-FI. Everything must be ORIGINAL (no names, characters, factions, designs, logos, lore, music or level layouts taken from existing games, films or books, so nothing can be copyright claimed). Before making any content or design, search the web for existing ideas in that space and make sure ours differs clearly; note what was checked in the report.
