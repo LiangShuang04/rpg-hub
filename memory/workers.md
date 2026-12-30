@@ -1,6 +1,6 @@
 # Worker roster (cmux workspace "Browser RPG CLAUDE.md setup")
 
-The hub itself: the Codex pane opened for the user (find its surface with `cmux identify`).
+The hub itself: **surface:1000020014** (Codex, ~/dev/rpg-hub), the pane the user types to.
 
 | Surface | Worker | Engine | Owns | Worktree / branch | Status at handover (2026-12-31) |
 |---|---|---|---|---|---|
