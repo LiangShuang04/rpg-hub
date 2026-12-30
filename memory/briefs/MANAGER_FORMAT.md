@@ -35,3 +35,6 @@ When your team branch is production quality and ready for main: `cmux agent mess
 
 ## Codex
 After ~06:45 KST a Codex agent may help, sparingly (small plan). Token-heavy work always goes to SoCLaaS.
+
+## No running programs from game code
+The SoCLaaS allowlist permits `godot ...`, and a GDScript run that way can start any program (OS.execute, OS.create_process, OS.execute_with_pipe, OS.shell_open, OS.kill). Specs must never suggest these as a workaround, and agent code must not call them (tools/tests included). The manager greps each diff for them before READY; the hub rejects any branch that adds one. If something needs an external program, the manager runs it itself.
