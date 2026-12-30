@@ -16,3 +16,7 @@ Hub: Claude, cmux surface:1000020000. Staging branch: `integrate` (.worktrees/in
 Old panes: surface:1000020014 (Astra, out of tokens; don't message until ~06:45, then sparingly), surface:1000020007 (~/dev/rpg shell).
 Launchers: bin/run_mgr.sh <team>, bin/soclaas_spawn.sh, bin/soclaas_close.sh. Briefs: memory/briefs/mgr/.
 Merge flow: team READY -> hub reviews (diff, all tests, window) -> merge --no-ff into integrate -> integrate into main when all green.
+
+
+## Update 04:10
+All managers on Sonnet; surfaces in memory/manager_surfaces.txt (map, character, enemies, weapons, graphics, story, gameplay, release). Release team (new) owns scripts/ui/ + menus/settings/export. Backlog: memory/backlog.md. Standing order: keep improving until the user returns.

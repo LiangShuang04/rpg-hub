@@ -5,3 +5,4 @@ gameplay 1000020050
 character 1000020058
 weapons 1000020059
 graphics 1000020060
+release 1000020065

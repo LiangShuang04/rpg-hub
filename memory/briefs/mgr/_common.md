@@ -16,4 +16,5 @@ Ownership (files each team may change; shared files: append-only, keep others' e
 - story: data/lore.json, data/quests.json, data/dialogue*.json, data/notes*.json, scripts/story/, scripts/npc/, tests/test_story.gd
 - gameplay: scripts/gameplay/, data/progression.json, data/encounters.json, tests/test_gameplay.gd
 - map: scripts/map/, data/map_*.json, tests/test_map.gd
+- release: scripts/ui/ (all existing UI), scripts/ui/menus/, scripts/settings/, scenes/menus/, export_presets.cfg, tests/test_release.gd, tests/test_ui.gd
 - project.godot [input]/[autoload]: append only; tests/run_tests.gd: append only.
