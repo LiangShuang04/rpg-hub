@@ -10,3 +10,4 @@ Managers out of usage too (handover in .worktrees/<team>/MANAGER_NOTES.md):
 READY, waiting for the hub's review (merge these first on resume):
 - map 406cf3b: Spirit Sense test stepped with a fixed delta; per-kind glyphs on sense marks. Map reports 31/31 suites pass.
 - character c852111: sword flight (G to fly, Space rise, X descend, Shift boost) + plunge strike, Materials.dress hook. Fly is on G because V clashed with map's Spirit Sense. The character manager has stopped and has no agents running. Still to do: robe colours, emotes, climbing, swimming.
+- gameplay d0546c4: realms + tribulation, alchemy, HUD re-skin, 40 m safe start, freed-enemy crash fix, meditate on Q. Gameplay reports all suites pass and 120 fps.
