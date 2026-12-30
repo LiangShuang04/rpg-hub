@@ -10,3 +10,4 @@
 - 2026-12-31: LimboAI v1.9.0 downloaded (user said yes), verified (sha256, MIT, loads in 4.8, tests pass), installed in enemies + integrate; AI migration queued for the enemies coder. Contract copied into each SoCLaaS worktree as CONTRACT.md (they can't read outside their worktree).
 - 2026-12-31 night: skills installed and trimmed; 6 Claude managers started (character, enemies, weapons take over the SoCLaaS coders; new graphics, story, gameplay); map agent converted to manager. Theme now post-apoc + sci-fi, original.
 - 2026-12-31 03:27: resume_at.sh 07:55 running (pid 20990): at 07:55 KST it messages the 7 managers and the hub to continue after the usage-limit reset; log in resume.log.
+- 03:45 merged map 272a0e2 -> integrate 9c35554 -> main bfa4892 (7 suites, 314 checks pass; 146 fps). main now has everything integrated so far.
