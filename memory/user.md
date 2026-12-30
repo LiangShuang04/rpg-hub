@@ -21,3 +21,4 @@
 - Codex: the user's 5-hour Codex limit resets at about 06:45 (KST) on 2026-12-31; after that any Codex agent (Astra included) may help, but sparingly (a 30 USD plan). All token-heavy work stays on SoCLaaS.
 - Every agent created must appear in cmux (its own pane) and be removed (pane closed) when it is done.
 - Always run graphify (`graphify update .`) on every new worktree as it is created (soclaas_spawn.sh does it).
+- GOAL (2026-12-31 night): make the game production ready, push toward AAA graphics, make it stand out, and surprise the user with a FUN game when they wake up.
