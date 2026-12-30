@@ -35,3 +35,4 @@
 - 07:03 map b3c3d42 sent back (conflict with story rename in data/map_markers.json). Added no-OS.execute rule to MANAGER_FORMAT (release's sandbox note); main has none.
 - 07:13 merged graphics edbba5a (the cultivation landscape) -> integrate -> main 86b588e. 29/29.
 - 07:18 merged enemies ba8a35e (beast attacks, 3-phase boss, 8 beasts) -> main 110770a. 29/29.
+- 07:24 merged map 363ada9 (icons, minimap expand, waypoint pillar) -> main d60ec2c. 31/31.
