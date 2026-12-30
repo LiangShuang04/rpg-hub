@@ -22,3 +22,4 @@
 - 05:15 merged weapons be4e607 (cultivation melee re-skin) -> integrate -> main.
 - 05:18 merged character 8fa146f (cultivator model) -> integrate -> main.
 - 05:22 merged map 0dc5e72 (ink scroll map) + release 6449e31 (title screen, menus, loading) -> integrate -> main e6eb4a2. 14 suites pass; game now boots to the title.
+- 05:28 merged character ec7913f (run gait + camera collision) -> integrate -> main.
