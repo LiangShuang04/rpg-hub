@@ -1,34 +1,20 @@
 # Feature backlog (hub-owned; teams take items for their area, mark "taken by <team>")
-Originality: web-check every idea before building; all names from data/lore.json.
+Theme: original cultivation (xianxia) action RPG. Web-check every idea and name; all names from story's lore.
 
-## release (new team)
-- Title screen + main menu (New / Continue / Settings / Credits / Quit), original logo and key art made in-engine.
-- Settings: graphics presets (low/med/high/ultra, FSR, resolution scale), audio sliders, key rebinding, mouse sensitivity, invert Y, subtitles size, colour-blind safe markers.
-- Pause menu, save slots + autosave, death screen, loading screen with lore tips.
-- Gamepad support end to end. macOS export preset + a smoke test that the exported build starts.
-- Bug bash: play 20 min per round, file bugs to owners via the hub; crash/error log check; perf profile (>=60 fps).
-
+## release
+- Title screen + main menu restyled (ink-and-gold, original logo), settings, pause, save slots, autosave, loading screen with lore tips, death/"meridians shattered" screen, gamepad, macOS export smoke test, hourly bug bash.
 ## gameplay
-- Rail handcar / draisine on the old track: rideable, fast travel between depot sites, fights from the car.
-- Companion salvage drone (scouts, marks loot, small zap) with upgrades.
-- Workbench crafting loop (data/recipes.json exists) and weapon upgrades at benches.
-- Dynamic events: a Shadeline glare storm (radiation surge, take cover), scavenger caravans, ambushes.
-
+- Realm breakthroughs with a meditation minigame and tribulation lightning; cultivation base; alchemy furnace (pill refining minigame); spirit-herb gathering; beast-core economy; sect contribution points and a sect shop.
+- Sword flight (unlock at a mid realm) as fast travel; spirit-spring cultivation spots.
+## spells (weapons team)
+- Technique hotbar (4-6), elements with interactions (fire+wind spreads, water+thunder chains), charge casts, combo finishers, a parry/qi shield, a talisman throwable, a flying-sword technique; technique comprehension levels.
 ## story
-- A trader NPC + barter economy using the new currency; 2 companion-style NPCs with short arcs.
-- Collectible log fragments that piece together SEXTANT; an ending cutscene in-engine.
-
+- Original world, sects, realms, protagonist arc, main quest to a realm-boss, side quests, sect elders and rivals, a merchant guild, readable jade slips; an in-engine ending sequence.
 ## enemies
-- More variety per faction, elite affixes visible, a mini-boss per region, enemy factions fighting each other.
-
-## weapons
-- Throwables (cell grenade, scrap bola), a shield/parry, weapon mods visible on the model.
-
+- Spirit beasts per region, demonic cultivators with techniques of their own, rival disciples (duels), a guardian construct, mini-bosses, factions fighting each other.
 ## graphics
-- Photo mode; weather variety; destructible props; foliage/scrub scatter; better water/oil puddles; LODs and occlusion for perf.
-
+- Mountain/bamboo/temple biome, volumetric mist, waterfalls and spirit springs, spirit-energy particles, technique VFX library, photo mode, LODs and occlusion for perf.
 ## map
-- Fast-travel UI tied to the handcar/relay points; discovery XP; map notes the player can write.
-
+- Scroll map art, discovery of sects/caves/springs, sword-flight fast-travel points, map notes.
 ## character
-- Character customisation (suit colours, salvage pieces), emotes, climbing/mantle polish, swimming in sludge pools.
+- Cultivator protagonist (robes, hair, sash cloth sim), cast poses, qinggong leap + air dash, meditation pose, cosmetic robes/artifacts.
