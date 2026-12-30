@@ -1,0 +1,6 @@
+Lead, round 3 for the backend team. Your branch is now on the integrated build (integrate @ 746fb3d): see "Round 2" in /private/tmp/claude-501/s/467199739747/scratchpad/teams/contract.md and run ALL test files. (In the merge I changed data_validator: freq is only required on pitched layers, not noise/brown.)
+New data in your worktree: data/map_markers.json and data/weapon_upgrades.json (both validated). Build:
+1. Exploration: `explored: PackedByteArray` (64×64 cells over ±64 m, 1 = seen; reveal a 20 m radius around the player at 4 Hz), saved and loaded, plus `map_markers() -> Array[Dictionary]` ({type, position, label, id}) for discovered sites (a site is discovered when any cell of its ruins is explored), ruins, cars and barrels seen, the active quest's targets, workbenches/campfires, and the last death position. Signal markers_changed.
+2. Weapon upgrades: `upgrade_weapon(slot_index: int, upgrade_id: String) -> bool` (checks applies_to against the weapon's archetype in data/movesets.json, max_per_weapon, removes the cost from the pack), the upgrades list stored on the inventory slot (slot.upgrades: Array[String]) and saved; `weapon_stats(slot_index) -> Dictionary` = base stats + upgrades, which PlayerCombat should use (tell me the exact call for the enemies team).
+3. validate_data covers map_markers.json and weapon_upgrades.json.
+Tests for each.
