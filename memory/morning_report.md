@@ -7,3 +7,6 @@ Managers out of usage too (handover in .worktrees/<team>/MANAGER_NOTES.md):
 - spells (weapons team): spells-core fce7c26 ready but unmerged; needs an integrate merge + pad defaults. spells-scrolls agent (surface:1000020101) still running, unreviewed.
 - story: 9683e94 not ready (test_story_cinema has 1 failure); story-fix agent still running.
 - graphics: gfx-temple and gfx-polish running, unreviewed; gfx-photo and gfx-dress paused with SIGSTOP (resume with kill -CONT).
+READY, waiting for the hub's review (merge these first on resume):
+- map 406cf3b: Spirit Sense test stepped with a fixed delta; per-kind glyphs on sense marks. Map reports 31/31 suites pass.
+- character c852111: sword flight (G to fly, Space rise, X descend, Shift boost) + plunge strike, Materials.dress hook. Fly is on G because V clashed with map's Spirit Sense. The character manager has stopped and has no agents running. Still to do: robe colours, emotes, climbing, swimming.
