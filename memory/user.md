@@ -20,3 +20,4 @@
 - Skills: install the confirmed list (not Claude Mem: overlaps the hub memory; not Headroom: an API proxy). Plain skills yes; hooks only after reading their code; nothing that weakens permission checks or safety hooks. Then `claude doctor` for health, keep one workflow system (superpowers) plus small single-purpose skills, report what was removed.
 - Codex: the user's 5-hour Codex limit resets at about 06:45 (KST) on 2026-12-31; after that any Codex agent (Astra included) may help, but sparingly (a 30 USD plan). All token-heavy work stays on SoCLaaS.
 - Every agent created must appear in cmux (its own pane) and be removed (pane closed) when it is done.
+- Always run graphify (`graphify update .`) on every new worktree as it is created (soclaas_spawn.sh does it).
