@@ -9,7 +9,7 @@ Rules that never bend: no screen shake (the user removed it). Every new worktree
 Report to the hub (surface:1000020000) with `cmux agent message surface:1000020000 --from <team> -- "READY ..."` when a milestone is production quality (merge-ready), and keep going on the next milestone; the hub merges READY work into main. Merge often in small, tested milestones rather than one huge one. Also send the hub a one-line STATUS every ~45 minutes.
 
 Ownership (files each team may change; shared files: append-only, keep others' entries):
-- character: scripts/player*.gd, scripts/third_person_camera.gd, scripts/character/, assets/models/scavenger*, tests/test_character.gd
+- character: scripts/player*.gd, scripts/vitals.gd, scripts/third_person_camera.gd, scripts/character/, assets/models/scavenger*, tests/test_character.gd
 - enemies: scripts/enemies/, assets/models/ for enemies, data/movesets.json, data/enemy_barks.json, tests/test_enemies.gd
 - weapons: scripts/weapons/, scripts/combat/, assets/models/ for weapons, data/weapon_*.json, tests/test_weapons.gd
 - graphics: scripts/world.gd lighting/environment/sky/weather/post sections, scripts/graphics/, shaders/, assets/materials/, tools/shots.gd, tests/test_graphics.gd
