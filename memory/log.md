@@ -12,3 +12,4 @@
 - 2026-12-31 03:27: resume_at.sh 07:55 running (pid 20990): at 07:55 KST it messages the 7 managers and the hub to continue after the usage-limit reset; log in resume.log.
 - 03:45 merged map 272a0e2 -> integrate 9c35554 -> main bfa4892 (7 suites, 314 checks pass; 146 fps). main now has everything integrated so far.
 - 03:48 merged enemies M1 504fd9f -> integrate b1d940c -> main 872d90f (7 suites pass, 120 fps).
+- 03:58 all 7 managers now on Sonnet (surfaces in memory/manager_surfaces.txt); old Opus panes force-closed (close-surface needs --force when a process runs; scripts fixed). Handover digests: bin/digest_session.py -> OLD_MANAGER_SCREEN.txt.
