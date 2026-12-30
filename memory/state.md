@@ -19,7 +19,7 @@ Game: 3D third-person post-apocalyptic action RPG ("The Rust Flats": a ruined ra
 - "Make this AAA grade; offload as much as possible to SoCLaaS/deepseek."
 
 ## Content made by SoCLaaS (all validated; in the worktrees that use them)
-items (83, incl. 15 notes), landmarks (20 ruins, 6 sites), enemies (8), barks + per-enemy barks, elites (10), enemy names (75), sounds (48), ui text, quests (14), recipes (25), movesets (16), weapon upgrades (12), map markers. Weapon designs (15 weapons): **pending at handover**; the integrator validates them and delivers them to .worktrees/weapons.
+items (83, incl. 15 notes), landmarks (20 ruins, 6 sites), enemies (8), barks + per-enemy barks, elites (10), enemy names (75), sounds (48), ui text, quests (14), recipes (25), movesets (16), weapon upgrades (12), map markers. Weapon designs: integrator reports 14 of 15 validated and delivered to Astra #3; salvaged_spear was rejected because its parts were too short, and Astra #3 will model it separately. Integrator and SoCLaaS are idle, awaiting orders.
 
 ## Open problems
 - Enemy physics 3.8 ms (budget 1.5) for 28 enemies.
