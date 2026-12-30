@@ -37,3 +37,4 @@
 - 07:18 merged enemies ba8a35e (beast attacks, 3-phase boss, 8 beasts) -> main 110770a. 29/29.
 - 07:24 merged map 363ada9 (icons, minimap expand, waypoint pillar) -> main d60ec2c. 31/31.
 - 07:31 map 106ac04 (Spirit Sense) was already in main via d60ec2c; test_map_sense fails on main (wall-clock ring timing), sent to map. Load avg 109: asked all teams for serial test runs, max 2 coders per team.
+- 07:32 hub hit usage limit; wrote morning_report.md.
