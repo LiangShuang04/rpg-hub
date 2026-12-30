@@ -11,6 +11,7 @@ Theme: original cultivation (xianxia) action RPG. Web-check every idea and name;
 ## story
 - Original world, sects, realms, protagonist arc, main quest to a realm-boss, side quests, sect elders and rivals, a merchant guild, readable jade slips; an in-engine ending sequence.
 ## enemies
+- (USER) 8-10 original spirit beasts with unique traits (silhouette, element, movement, signature technique, weakness, quirk, habitat, drops) + 1-2 beast kings; bestiary in the journal.
 - Spirit beasts per region, demonic cultivators with techniques of their own, rival disciples (duels), a guardian construct, mini-bosses, factions fighting each other.
 ## graphics
 - Mountain/bamboo/temple biome, volumetric mist, waterfalls and spirit springs, spirit-energy particles, technique VFX library, photo mode, LODs and occlusion for perf.
