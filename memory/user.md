@@ -10,3 +10,11 @@
 - Controls they care about: running must work and look right.
 - SoCLaaS API is free: always prioritise giving tasks to SoCLaaS (coding included); Claude reviews and sends amendments.
 - When making anything, always search online first for a ready-made library / Godot addon / built-in engine feature, and use it instead of coding it from scratch. Put the chosen library (URL, licence, install) in the brief.
+
+## Overnight standing orders (2026-12-31, the user is asleep and approves nothing)
+- Team format, always: one Claude manager per team, managing SoCLaaS sub-agents that do ALL the coding and heavy lifting. The manager only reviews, sends amendments back to its SoCLaaS agents, and reports to the hub once the code in its worktree is production quality. Claude (hub and managers) writes no code. Managers may spawn SoCLaaS agents; the hub may spawn more managers. As many agents as useful, to make the game AAA.
+- Before writing any code: search online for an existing solution.
+- The hub reviews (full diff, all tests, a windowed run) and merges into main everything the managers report ready, including what is waiting on `integrate`. Failures go back to the team, not into main. Every merge is its own merge commit (revertible).
+- Downloads allowed without asking: MIT/BSD/Apache/CC0 libraries from official GitHub releases or the Godot Asset Library, with a verified checksum, pinned in tools/install_addons.sh. Never anything paid. Anything else that needs the user's approval is skipped (not held) and listed in the morning report.
+- New SoCLaaS worktrees get the same scoped opencode.json (edit inside the worktree; bash: godot, sculta, read-only commands; no web, no external directories).
+- Skills: install the confirmed list (not Claude Mem: overlaps the hub memory; not Headroom: an API proxy). Plain skills yes; hooks only after reading their code; nothing that weakens permission checks or safety hooks. Then `claude doctor` for health, keep one workflow system (superpowers) plus small single-purpose skills, report what was removed.
