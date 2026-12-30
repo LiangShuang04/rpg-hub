@@ -14,3 +14,4 @@
 - 03:48 merged enemies M1 504fd9f -> integrate b1d940c -> main 872d90f (7 suites pass, 120 fps).
 - 03:58 all 7 managers now on Sonnet (surfaces in memory/manager_surfaces.txt); old Opus panes force-closed (close-surface needs --force when a process runs; scripts fixed). Handover digests: bin/digest_session.py -> OLD_MANAGER_SCREEN.txt.
 - 04:01 release team started (surface 1000020065); backlog.md written; all teams told to keep improving from the backlog.
+- 04:23 PIVOT to an original cultivation action RPG (user). Brief memory/briefs/PIVOT_CULTIVATION.md broadcast to all 8 managers; backlog rewritten; CLAUDE.md theme on integrate+main; bin/run_codex.sh for Codex model/VFX help after ~06:45 (one at a time, on CODEX requests).
