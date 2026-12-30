@@ -16,3 +16,4 @@
 - 04:01 release team started (surface 1000020065); backlog.md written; all teams told to keep improving from the backlog.
 - 04:23 PIVOT to an original cultivation action RPG (user). Brief memory/briefs/PIVOT_CULTIVATION.md broadcast to all 8 managers; backlog rewritten; CLAUDE.md theme on integrate+main; bin/run_codex.sh for Codex model/VFX help after ~06:45 (one at a time, on CODEX requests).
 - 04:29 user: add xianxia beasts, each with unique characteristics (sent to enemies + story: 8-10 beasts + 1-2 beast kings, bestiary). User going to sleep.
+- 05:00 merged release 77c3491 -> integrate -> main e8bdf9c. Lesson: always cd into .worktrees/integrate in the SAME command before merging (a stray merge hit the main checkout on branch inventory; aborted and reset, no harm).
