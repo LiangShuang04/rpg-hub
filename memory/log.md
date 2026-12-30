@@ -30,3 +30,4 @@
 - 06:24 release e8348c2 (cultivation HUD, death screen) already on main via 7afd1b1; 21/21 suites pass.
 - 06:31 merged enemies 9bc9399 (LimboAI, bell boss, 4 beasts, deterministic tests) -> integrate -> main 7f33e43. 21/21 suites.
 - 06:41 merged character 03e4cb1 (movement kit, cast API) -> integrate -> main.
+- 06:46 Codex #1 (cultivator model polish for character) in surface:1000020135, worktree .worktrees/codex-cultivator (branch codex-cultivator from character). One Codex at a time.
