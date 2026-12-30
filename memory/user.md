@@ -18,3 +18,5 @@
 - Downloads allowed without asking: MIT/BSD/Apache/CC0 libraries from official GitHub releases or the Godot Asset Library, with a verified checksum, pinned in tools/install_addons.sh. Never anything paid. Anything else that needs the user's approval is skipped (not held) and listed in the morning report.
 - New SoCLaaS worktrees get the same scoped opencode.json (edit inside the worktree; bash: godot, sculta, read-only commands; no web, no external directories).
 - Skills: install the confirmed list (not Claude Mem: overlaps the hub memory; not Headroom: an API proxy). Plain skills yes; hooks only after reading their code; nothing that weakens permission checks or safety hooks. Then `claude doctor` for health, keep one workflow system (superpowers) plus small single-purpose skills, report what was removed.
+- Codex: the user's 5-hour Codex limit resets at about 06:45 (KST) on 2026-12-31; after that any Codex agent (Astra included) may help, but sparingly (a 30 USD plan). All token-heavy work stays on SoCLaaS.
+- Every agent created must appear in cmux (its own pane) and be removed (pane closed) when it is done.
