@@ -27,3 +27,4 @@
 - 06:04 merged map 0c153ae (fast travel, discovery, notes) -> integrate -> main. Machine load avg ~40: enemy perf test flips; treat as load noise if it passes on rerun.
 - 06:09 merged release 2769ead (rename + migration) -> integrate -> main. Asked enemies to make timing tests deterministic.
 - 06:19 merged release b05a4f7 (settings + pause) -> integrate -> main.
+- 06:24 release e8348c2 (cultivation HUD, death screen) already on main via 7afd1b1; 21/21 suites pass.
