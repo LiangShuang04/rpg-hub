@@ -27,6 +27,9 @@ PY
 PROMPT="You are a SoCLaaS coding agent ($NAME). Work ONLY in this folder ($WT, git branch $NAME); do not commit, merge, stash or reset. 1) Read CLAUDE.md (project rules), CONTRACT.md (team interfaces) and TASK.md (your task). 2) graphify-out/ has a graph of the data files and docs (graphify does not parse GDScript: use rg and read only the lines it points to, not whole files). 3) Before writing anything, check whether Godot 4.8 already has a built-in node or class for it, or whether an addon already in addons/ does it; use those instead of new code. 4) Run godot --headless --path . --import twice, then every tests/*.gd to see where things stand. 5) Do TASK.md in small steps: after each change run --check-only on the scripts you touched and rerun the tests. 6) When finished (or stuck after three tries), write REPORT.md: what you changed (file:function), test output, what is not done. Then say DONE. Your manager reviews your work and may send you amendments."
 L=$WT/.opencode_launch.sh
 printf '#!/bin/zsh\ncd %s\nexec opencode . -m soclaas/%s --prompt %q\n' "$WT" "$MODEL" "$PROMPT" > $L; chmod +x $L
-if [ -n "$FROM" ]; then S=$($CM new-split down --surface "$FROM" --focus false --command "$L" | awk '{print $2}'); else S=$($CM new-split right --focus false --command "$L" | awk '{print $2}'); fi
+# Tabs, not splits: opencode hangs at 99% CPU in tiny split panes (found by the release team).
+PANE=pane:1000020000
+if [ -n "$FROM" ]; then PANE=$($CM tree 2>/dev/null | awk -v s="$FROM" '/pane pane:/{p=$2} index($0,s" "){print p; exit}'); [ -z "$PANE" ] && PANE=pane:1000020000; fi
+S=$($CM new-surface --pane "$PANE" --focus false --command "$L" | awk '{print $2}')
 ( sleep 20; $CM send-key --surface "$S" enter >/dev/null 2>&1 ) &
 echo "$S $WT"
