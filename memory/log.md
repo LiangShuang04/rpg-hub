@@ -20,3 +20,4 @@
 - 05:03 merged weapons-merge 7496dd9 -> integrate -> main (8 suites, weapons 112; 120 fps; kept main's opencode.json).
 - 05:09 merged gameplay 2ba94e2 -> integrate -> main (10 suites, 523 checks, 120 fps).
 - 05:15 merged weapons be4e607 (cultivation melee re-skin) -> integrate -> main.
+- 05:18 merged character 8fa146f (cultivator model) -> integrate -> main.
