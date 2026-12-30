@@ -7,3 +7,4 @@
 - 2026-12-31: integrated 5 teams on `integrate` 746fb3d (272 tests pass, 1 perf failure); sent round 3 to character, enemies, UI, audio and backend; opened the map (Claude) and weapons (Astra #3) teams; deepseek wrote weapon upgrades and map markers (validated) and was writing weapon designs.
 - 2026-12-31: handover: the hub (Astra) was created; the Claude lead became the integrator worker.
 - 2026-12-31: Astra out of tokens; Claude is the hub again. Astra #1-#3 panes had closed mid-task; their worktrees got HANDOFF.md, and SoCLaaS deepseek agents took over in surfaces 1000020015 (character), 1000020016 (enemies), 1000020017 (weapons). Coding bake-off run; graphify run on all worktrees.
+- 2026-12-31: LimboAI v1.9.0 downloaded (user said yes), verified (sha256, MIT, loads in 4.8, tests pass), installed in enemies + integrate; AI migration queued for the enemies coder. Contract copied into each SoCLaaS worktree as CONTRACT.md (they can't read outside their worktree).
