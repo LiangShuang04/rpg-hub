@@ -34,3 +34,4 @@
 - 06:56 merged story 0f12751 (names + playtest), release 42297d6 (gamepad), character fdd0af5 (Codex #1 cultivator polish) -> main a2fcdfa. Codex #1 done, pane closed; no Codex running.
 - 07:03 map b3c3d42 sent back (conflict with story rename in data/map_markers.json). Added no-OS.execute rule to MANAGER_FORMAT (release's sandbox note); main has none.
 - 07:13 merged graphics edbba5a (the cultivation landscape) -> integrate -> main 86b588e. 29/29.
+- 07:18 merged enemies ba8a35e (beast attacks, 3-phase boss, 8 beasts) -> main 110770a. 29/29.
