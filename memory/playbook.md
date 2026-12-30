@@ -15,3 +15,6 @@ Give SoCLaaS as much as possible and never leave it idle: content (items, enemie
 
 ## Showing the user
 Ask the integrator for windowed screenshots, or to open the game in a window for the user to play. The user wants to see everything; every running agent is visible in its own cmux pane.
+
+## Every new agent's brief includes (the user's standing instruction)
+"First run `graphify update .` in your worktree if graphify-out/ is missing, and use `graphify query/def/callers` before reading whole files." (graphify does not parse GDScript, so for .gd code use `rg` and read only the lines it points to.)
