@@ -42,3 +42,4 @@
 - 08:23 merged enemies eb7f6ab (M5), release 0d4f148 (save slots, export), story 5806f48 (opening/ending, NPCs) -> main 0e95122. 36/36, playtest 35/0.
 - 08:34 merged release 7e2749d (test_settings key-agnostic) -> main d9b23d0. character c852111 sent back: project.godot conflict with main.
 - 08:41 merged map b5c2736 (discoveries) + release af5202d (bug-bash 1) -> main 3ce52f0. 38/38. (macOS has no 'timeout'; don't use it in test loops.)
+- 08:59 merged story 6dff5d6 (Shardscale Guild) + character fe81471 (sword flight, dyes, emotes) -> main e1ed212. 41/41.
