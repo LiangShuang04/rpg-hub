@@ -33,3 +33,4 @@
 - 06:46 Codex #1 (cultivator model polish for character) in surface:1000020135, worktree .worktrees/codex-cultivator (branch codex-cultivator from character). One Codex at a time.
 - 06:56 merged story 0f12751 (names + playtest), release 42297d6 (gamepad), character fdd0af5 (Codex #1 cultivator polish) -> main a2fcdfa. Codex #1 done, pane closed; no Codex running.
 - 07:03 map b3c3d42 sent back (conflict with story rename in data/map_markers.json). Added no-OS.execute rule to MANAGER_FORMAT (release's sandbox note); main has none.
+- 07:13 merged graphics edbba5a (the cultivation landscape) -> integrate -> main 86b588e. 29/29.
