@@ -18,3 +18,6 @@ The hub takes windowed screenshots, or to open the game in a window for the user
 
 ## Every new agent's brief includes (the user's standing instruction)
 "First run `graphify update .` in your worktree if graphify-out/ is missing, and use `graphify query/def/callers` before reading whole files." (graphify does not parse GDScript, so for .gd code use `rg` and read only the lines it points to.)
+
+## Libraries before code (the user's standing instruction)
+Before any brief: search online for a Godot 4 addon, library or built-in feature that already does it (check the licence is permissive, it supports Godot 4.x and it is maintained). The brief names it with its URL and install steps; agents integrate it rather than re-implementing it. Downloads into the repo need the user's yes (name, source, size).
