@@ -5,7 +5,7 @@ AT=${1:-07:55}; CM=/Applications/cmux.app/Contents/Resources/bin/cmux; LOG=~/dev
 now=$(date +%s); target=$(date -j -f "%Y-%m-%d %H:%M" "$(date +%Y-%m-%d) $AT" +%s)
 [ $target -le $now ] && target=$((target + 86400))
 echo "$(date) waiting until $(date -r $target)" >> $LOG
-while [ $(date +%s) -lt $target ]; do sleep 30; done
+while [ $(date +%s) -lt $target ]; do left=$((target - $(date +%s))); sleep $(( left < 300 ? left : 300 )); done
 MSG="Resume: the Claude usage limit has reset ($(date +%H:%M)). If you stopped because of the limit, continue your current milestone from where you left off. If your context was lost, re-read your brief (~/dev/rpg-hub/memory/briefs/mgr/), REPORT.md files and git log in your worktree first. Keep following MANAGER_FORMAT.md."
 for s in 1000020012 1000020019 1000020020 1000020021 1000020022 1000020023 1000020024; do
   echo "$(date +%T) surface:$s $($CM agent message surface:$s --from Resume -- "$MSG" 2>&1 | head -1)" >> $LOG

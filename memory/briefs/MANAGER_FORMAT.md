@@ -19,6 +19,12 @@ You are a **Claude team manager**. You manage a team of **SoCLaaS coding agents*
 4. Spawn as many as the work splits into, each owning separate files.
 5. Message an agent: `cmux agent message surface:<id> --from <your team> -- "<text>"`. It replies in its pane and writes REPORT.md when done.
 
+## Token budget (user, 2026-12-31)
+- High-level orders to SoCLaaS (goal, files, interfaces, check); no step-by-step instructions or code for them.
+- Read REPORT.md, run the tests, read only the diff hunks that matter (git diff --stat first); graphify/rg for lookups.
+- No screen polling: wait for DONE/REPORT.md, check every 20-30 min; one batched amendment per round; STATUS every ~90 min.
+- Reading, searching, summarising and drafting go to SoCLaaS.
+
 ## Reviewing
 - Read the agent's full diff (`git -C <its worktree> diff` plus new files), REPORT.md, and run in its worktree when it is idle: import twice, `--check-only` on every changed script, every tests/*.gd. Take windowed screenshots (`godot --path . --script res://tools/shots.gd -- <dir> <label>` and your own captures) and look at them; SoCLaaS agents cannot open windows.
 - Anything wrong: send precise amendments (file, what is wrong, what correct looks like, the failing output) and review again. Repeat until it is production quality: tests pass, no script errors, perf within budget (+0.5 ms per feature), looks right in the window, follows CLAUDE.md and CONTRACT.md.
