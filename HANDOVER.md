@@ -2,6 +2,23 @@
 
 Written 2026-12-31 by the outgoing hub (Claude Opus, cmux surface:1000020000). Read this file first, then `AGENTS.md`, `memory/user.md`, `memory/briefs/MANAGER_FORMAT.md` and the end of `memory/log.md`.
 
+## 0. FIRST TASK for the next session (from the user, 2026-12-31)
+
+**Fix the jump.** In mid-air the cultivator's legs bend the wrong way (knees fold backwards), and it looks unnatural. The user's screenshot shows both lower legs kicked back behind the body with the feet pointing down.
+
+Order of work, as the user asked:
+1. **Search the web first** for a ready-made character movement or animation suite, or a close substitute whose code can be copied. Only if nothing fits does SoCLaaS write the movement itself. Look for:
+   - Godot 4 third-person controllers;
+   - Godot Asset Library character/locomotion packs;
+   - CC0 or MIT humanoid animation sets with jump, fall and land clips that can be retargeted onto our rig, via Godot 4's retargeting / SkeletonProfileHumanoid;
+   - procedural leg IK, using Godot 4.8's built-in TwoBoneIK3D or SkeletonModifier3D.
+   Check each one's licence (MIT, BSD, Apache or CC0 only), pin it, and checksum-verify it as in tools/install_addons.sh. Write down what was searched and why the chosen one wins.
+2. The character leader writes the spec around the chosen library: files, interfaces, check. SoCLaaS does the integration.
+3. Check that the knees bend forward in every airborne pose: jump, the qinggong leap, air dash, fall, landing, wall-run kick-off and the plunge strike. Use windowed side-view screenshots and a test that asserts knee direction (shin forward of the thigh line) for each pose.
+4. Then resume the normal flow.
+
+Relevant code: scripts/character/ (procedural gait and poses), assets/models/cultivator.sculta (rig), tests/test_character.gd and test_flight.gd.
+
 ## 1. The setup to reproduce exactly
 
 ```
