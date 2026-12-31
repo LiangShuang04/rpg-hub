@@ -153,16 +153,11 @@ Run long checks with `run_in_background`. Batch disjoint branches into one test 
   - The main checkout `~/dev/rpg` sits on branch `inventory` at an old commit. It's harmless, but the user plays from `integrate` or `main`.
   - Many finished agent worktrees remain under `.worktrees/`. Remove those whose branches are merged once the teams are done (`git worktree list`).
 
-### Last-minute state (written just before this session closed)
-- `main` = `e87947a`, with gameplay's final work. All 8 teams are DONE.
-- **Spells is the only unmerged final READY:** `spells-ready` @ `66a6853`, with the perks pad moved from LT to D-pad Down. It was merged into `.worktrees/integrate` **uncommitted**, and its test run may have been cut off when the session closed. On start:
-  1. `cd .worktrees/integrate && git status`
-  2. If a merge is in progress: `git merge --abort`
-  3. Re-run section 4 on `66a6853`. Its test_spells "<=0.5 ms per frame" check is flaky; rerun once if it is the only failure.
-  4. Merge to `main`.
-  5. Push with `bin/publish_github.sh` (section 7).
-- cmux still open: the spells manager (surface 1000020059) and maybe its coder tab. Close both once spells is merged. Every other manager pane is already closed.
-- A game window may still be running from `integrate`; leave it.
+### Final state (when this session closed)
+- `main` = `998d9c0`, pushed to GitHub. It has all 8 teams' final work, spells included (61/61 suites, playtest 84/0), plus a README with screenshots.
+- No merge is pending, and `integrate` matches `main`. Every manager and coder pane is closed.
+- Left unmerged on purpose: `release` @ `f96fa7b` (onboarding, 2 failing checks) and `map-ink` (the ink scroll, broken on screen). See each team's MANAGER_NOTES.md.
+- Small known bugs: the map hint line overflows, and `hear_rumor` does nothing yet. test_spells' "<=0.5 ms per frame" check is flaky; rerun it once.
 
 ## 6. Starting the next session
 
