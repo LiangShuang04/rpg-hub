@@ -44,3 +44,4 @@
 - 08:41 merged map b5c2736 (discoveries) + release af5202d (bug-bash 1) -> main 3ce52f0. 38/38. (macOS has no 'timeout'; don't use it in test loops.)
 - 08:59 merged story 6dff5d6 (Shardscale Guild) + character fe81471 (sword flight, dyes, emotes) -> main e1ed212. 41/41.
 - 09:08 graphics 6ff0beb sent back: ModelDresser vs character robe dyes (test_style fails).
+- 09:23 merged gameplay d1f8f48 (first 10 minutes) -> main 8b1c93c. enemies f4e0b7c sent back: breaks gameplay pacing test (rust_hound hp 108).
