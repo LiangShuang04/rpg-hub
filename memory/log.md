@@ -53,3 +53,4 @@
 - 11:05 wrote HANDOVER.md (setup, rules, review procedure, state); MANAGER_FORMAT/_common theme updated to cultivation; added bin/run_mgr_codex.sh.
 - 11:11 merged character 89e3bc2 (seal, pad gating) + story 613589f (ambient lines) -> main 4c4c284. 55/55, playtest 84/0. DONE: enemies, character, story, graphics.
 - 11:13 user: jump legs bend the wrong way; FIRST TASK next session = fix jump, web-search existing movement/animation suites before SoCLaaS codes (HANDOVER section 0).
+- 11:22 merged graphics f12ac2c (rain) -> main 1d9b6e2. 56/56, playtest 84/0. The b4baab7 check no longer applies.
