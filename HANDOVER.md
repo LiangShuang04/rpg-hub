@@ -138,11 +138,11 @@ Run long checks with `run_in_background`. Batch disjoint branches into one test 
 - **Done (DONE received):** enemies, and character. Character's final READY `89e3bc2` (the Three-Stroke Seal and pad input gating) was being merged with story `613589f` (ambient NPC lines) in `integrate` at handover. **Check `integrate` vs `main` first.**
 - **Still to land:**
   - **spells:** its branch is `spells-ready`, rebuilt without the rain. It brings the spell system, qi, the hotbar, pad slots, the hit-pause on physics delta, and the test-fake fixes. This is the biggest missing piece: the player has no spells on `main` yet.
-  - **gameplay:** kiln stoking off the global RT binding, spring cultivation, core absorption, and the text-bleed fix.
-  - **map:** the living ink scroll; it may stop at wrap-up.
+  - **gameplay:** DONE. Final READY `2095dcf` (spring cultivation, gamepad navigation, HUD text no longer bleeding through screens). Merge `2095dcf`, not the branch head `fb9c591`, which is untested.
+  - **map:** DONE, nothing to merge. The ink scroll is NOT shipped: it was broken on screen, and the work in progress is on branch `map-ink`. Known bugs on `main`: the map hint line runs off both edges, and story's `hear_rumor` call does nothing yet.
   - **graphics:** DONE. Final READY `f12ac2c`: rain plus wet ground and puddles, 78-80 fps in rain at 1080p. Merge it if `main` doesn't have it yet.
-  - **release:** bug-bash fixes, the `progress_reset` signal, and pack-screen pad focus.
-  - **story:** the editorial proofreading pass.
+  - **release:** DONE, no final READY. Branch `release` @ `f96fa7b` (onboarding plus bug-bash fixes) is unmerged: `test_onboarding` fails 2 checks on realm-panel overlap, and the full suites and playtest weren't rerun after merging `main`. Notes are in `.worktrees/release/MANAGER_NOTES.md`.
+  - **story:** DONE. The editorial proofreading pass was not started.
 - **Ideas for later:**
   - a beast-core and sect-shop economy beyond selling;
   - more realms' content (only the first areas are filled);
