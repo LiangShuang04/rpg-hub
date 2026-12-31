@@ -38,3 +38,6 @@ After ~06:45 KST a Codex agent may help, sparingly (small plan). Token-heavy wor
 
 ## No running programs from game code
 The SoCLaaS allowlist permits `godot ...`, and a GDScript run that way can start any program (OS.execute, OS.create_process, OS.execute_with_pipe, OS.shell_open, OS.kill). Specs must never suggest these as a workaround, and agent code must not call them (tools/tests included). The manager greps each diff for them before READY; the hub rejects any branch that adds one. If something needs an external program, the manager runs it itself.
+
+## One agent per worktree
+bin/soclaas_spawn.sh launches the agent in its own cmux tab. Never open another tab or pane on the same worktree; check with `ps` that each worktree has exactly one opencode process.

@@ -4,8 +4,8 @@ Theme: original cultivation (xianxia) action RPG. Web-check every idea and name;
 ## release
 - Title screen + main menu restyled (ink-and-gold, original logo), settings, pause, save slots, autosave, loading screen with lore tips, death/"meridians shattered" screen, gamepad, macOS export smoke test, hourly bug bash.
 ## gameplay
-- Realm breakthroughs with a meditation minigame and tribulation lightning; cultivation base; alchemy furnace (pill refining minigame); spirit-herb gathering; beast-core economy; sect contribution points and a sect shop. [taken by gameplay: breakthroughs, alchemy, herbs done; beast cores + contribution points + sect shop in progress]
-- Sword flight (unlock at a mid realm) as fast travel; spirit-spring cultivation spots.
+- Realm breakthroughs with a meditation minigame and tribulation lightning; cultivation base; alchemy furnace (pill refining minigame); spirit-herb gathering; beast-core economy; sect contribution points and a sect shop. [taken by gameplay: breakthroughs, alchemy, herbs done; beast cores done; shop belongs to story; contribution points dropped]
+- Sword flight (unlock at a mid realm) as fast travel; spirit-spring cultivation spots. [spring cultivation + beast-core absorption taken by gameplay; sword flight: map]
 ## spells (weapons team)
 - Technique hotbar (4-6), elements with interactions (fire+wind spreads, water+thunder chains), charge casts, combo finishers, a parry/qi shield, a talisman throwable, a flying-sword technique; technique comprehension levels.
 ## story
