@@ -41,3 +41,6 @@ The SoCLaaS allowlist permits `godot ...`, and a GDScript run that way can start
 
 ## One agent per worktree
 bin/soclaas_spawn.sh launches the agent in its own cmux tab. Never open another tab or pane on the same worktree; check with `ps` that each worktree has exactly one opencode process.
+
+## Required checks before READY
+All tests/*.gd one at a time, plus tools/story_playtest.gd (plays every quest; must end 0 failures).
