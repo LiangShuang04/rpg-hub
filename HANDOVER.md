@@ -162,3 +162,15 @@ Run long checks with `run_in_background`. Batch disjoint branches into one test 
    ```
    Use `run_mgr_codex.sh` for a Codex leader. Record each one in `memory/manager_surfaces.txt`.
 3. Leaders read their `MANAGER_NOTES.md` and continue. The hub resumes reviewing READYs using section 4.
+
+## 7. GitHub (public, for the user's resume)
+
+- Game: https://github.com/LiangShuang04/lanterns-above-the-mist. Hub notes: https://github.com/LiangShuang04/rpg-hub. Both are **public**.
+- **Never `git push` directly, and don't add an `origin` remote.** The local history still has the user's personal email on old commits. Always publish with:
+  ```sh
+  OLD_EMAIL=$(git config --global user.email) ~/dev/rpg-hub/bin/publish_github.sh /Users/liang/dev/rpg LiangShuang04/lanterns-above-the-mist main
+  OLD_EMAIL=$(git config --global user.email) ~/dev/rpg-hub/bin/publish_github.sh ~/dev/rpg-hub LiangShuang04/rpg-hub main
+  ```
+  It rewrites a temporary clone to the GitHub no-reply address, deterministically, so each push is a fast-forward, and refuses to push if any other email remains.
+- Both local repos have `user.email` set to the no-reply address, so new commits are already clean. Never write the personal email into any tracked file.
+- Push after each merge to `main`.
