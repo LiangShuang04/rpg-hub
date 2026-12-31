@@ -45,3 +45,4 @@
 - 08:59 merged story 6dff5d6 (Shardscale Guild) + character fe81471 (sword flight, dyes, emotes) -> main e1ed212. 41/41.
 - 09:08 graphics 6ff0beb sent back: ModelDresser vs character robe dyes (test_style fails).
 - 09:23 merged gameplay d1f8f48 (first 10 minutes) -> main 8b1c93c. enemies f4e0b7c sent back: breaks gameplay pacing test (rust_hound hp 108).
+- 09:40 merged story b110675 (side quests, 73 steps), gameplay a0c5cee (beast cores), character c8b9934 (wall-run) -> main d0a04b5. 45/45.
