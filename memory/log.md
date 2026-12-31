@@ -51,3 +51,4 @@
 - 10:30 merged map a6c5aea (save-slot map state, map gamepad) -> main 3fc3ae0. 52/52, playtest 84/0. gameplay + spells rebuilding branches without rain b4baab7.
 - 10:50 USER BACK. Broadcast wrap-up. merged enemies 99d55f7 -> main 8cdee3c.
 - 11:05 wrote HANDOVER.md (setup, rules, review procedure, state); MANAGER_FORMAT/_common theme updated to cultivation; added bin/run_mgr_codex.sh.
+- 11:11 merged character 89e3bc2 (seal, pad gating) + story 613589f (ambient lines) -> main 4c4c284. 55/55, playtest 84/0. DONE: enemies, character, story, graphics.
