@@ -21,6 +21,6 @@ true' -- "$BR" >/dev/null
 if git log "$BR" --format='%ae%n%ce' | grep -qvF "$NEW_EMAIL"; then
   echo "other author emails remain:"; git log "$BR" --format='%ae%n%ce' | sort -u | grep -vF "$NEW_EMAIL" | grep -v "noreply@anthropic.com" && { echo "not pushing"; exit 1; }
 fi
-git push -q "https://github.com/$DEST.git" "$BR:$BR"
+git -c credential.helper= -c credential.helper="!gh auth git-credential" push -q "https://github.com/$DEST.git" "$BR:$BR"
 echo "pushed $BR to https://github.com/$DEST ($(git rev-parse --short $BR))"
 rm -rf "$TMP"
