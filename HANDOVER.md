@@ -100,7 +100,7 @@ Always `cd /Users/liang/dev/rpg/.worktrees/integrate &&` **in the same command**
    - grep the changed names for agent files (`MANAGER|NOTES|TASK|REPORT|opencode|specs/|CODEX|\.md$`);
    - grep added lines for the banned OS calls;
    - list files outside the team's area and read those hunks;
-   - check `git merge-base --is-ancestor b4baab7 <branch>` **fails**. `b4baab7` is graphics' unfinished rain, which must not come back.
+   - before graphics' finished rain (`f12ac2c`) is on `main`, check `git merge-base --is-ancestor b4baab7 <branch>` fails, because `b4baab7` was the unfinished rain. Once `f12ac2c` is merged, this check no longer applies.
 2. **Clear the way:** remove untracked `.uid` files the branch also adds; otherwise the merge refuses.
 3. **Merge:** `git merge --no-ff --no-commit <branch>`. On a conflict: `git merge --abort; git reset --hard HEAD`, and send it back.
 4. **Import:** `godot --headless --path . --import`, twice.
@@ -123,7 +123,7 @@ Run long checks with `run_in_background`. Batch disjoint branches into one test 
   - **spells:** its branch is `spells-ready`, rebuilt without the rain. It brings the spell system, qi, the hotbar, pad slots, the hit-pause on physics delta, and the test-fake fixes. This is the biggest missing piece: the player has no spells on `main` yet.
   - **gameplay:** kiln stoking off the global RT binding, spring cultivation, core absorption, and the text-bleed fix.
   - **map:** the living ink scroll; it may stop at wrap-up.
-  - **graphics:** rain, unfinished; don't merge the old `b4baab7`.
+  - **graphics:** DONE. Final READY `f12ac2c`: rain plus wet ground and puddles, 78-80 fps in rain at 1080p. Merge it if `main` doesn't have it yet.
   - **release:** bug-bash fixes, the `progress_reset` signal, and pack-screen pad focus.
   - **story:** the editorial proofreading pass.
 - **Ideas for later:**
