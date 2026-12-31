@@ -50,3 +50,4 @@
 - 10:20 merged map 845f081 (ArrayTravel cinematic), story e2ba30a (two endings), graphics 221a081 (brighter nights; rain tip b4baab7 excluded) -> main c6766d6. 51/51, playtest 84/0. fps noise: main and integrate both swing 50-120.
 - 10:30 merged map a6c5aea (save-slot map state, map gamepad) -> main 3fc3ae0. 52/52, playtest 84/0. gameplay + spells rebuilding branches without rain b4baab7.
 - 10:50 USER BACK. Broadcast wrap-up. merged enemies 99d55f7 -> main 8cdee3c.
+- 11:05 wrote HANDOVER.md (setup, rules, review procedure, state); MANAGER_FORMAT/_common theme updated to cultivation; added bin/run_mgr_codex.sh.

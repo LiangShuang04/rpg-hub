@@ -1,4 +1,6 @@
-# Command hub for the Wasteland RPG
+# Command hub for "Lanterns Above the Mist" (was the Wasteland RPG)
+
+**Next hub: read HANDOVER.md first** (setup, rules, review procedure, state).
 
 **Since 2026-12-31 the hub is the Claude session in cmux surface:1000020000** (Astra/Codex ran out of tokens). These notes stay the hub's memory, whoever runs it.
 

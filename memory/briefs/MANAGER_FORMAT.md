@@ -6,9 +6,9 @@ You are a **Claude team manager**. You manage a team of **SoCLaaS coding agents*
 - **graphify:** ALWAYS run `graphify update .` in every new worktree you create (the spawn script does it for agents; do it for any other worktree); use `graphify query/def/callers` for the data files and docs (it does not parse GDScript: use rg for .gd).
 
 ## Theme and originality
-- The game is **post-apocalyptic + sci-fi**. Everything must be **original**: no names, characters, factions, creature designs, logos, lore, music or layouts from existing games, films or books (e.g. nothing that reads as Fallout, Borderlands, Stalker, Metro, Mass Effect, Halo, Horizon, Mad Max, Star Wars, Warhammer).
+- The game is **"Lanterns Above the Mist"**, an original **cultivation (xianxia) action RPG**: spells are the main attacks, sword arts are melee, no guns. Post-apocalyptic and sci-fi themes were dropped by the user. The feel is Chinese cultivation web novels, but nothing may be copied from any existing work (no names, characters, sects, techniques, creature designs, lore or layouts from existing novels, games, films).
 - Before any content or design (yours or a SoCLaaS agent's), **search the web for existing ideas** in that space and check ours differs clearly. Put "originality checked: <what you searched>" in every spec and report. Reject SoCLaaS output that copies.
-- The shared lore lives in data/lore.json (the story team owns it); every team's names and flavour must fit it.
+- The shared lore lives in data/lore.json and display names in data/name_map.json (the story team owns them); every team's names and flavour must fit them.
 
 ## Spawning a SoCLaaS agent
 1. Commit the current state of your team worktree on your team branch (so the agent branches from it).
